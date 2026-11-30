@@ -217,6 +217,10 @@ See also: `~/.codex/instructions/Learnings.md`
 
 ## Recent changes
 
+### 2026-07-20
+
+- **Governance security gate Python setup**: updated `.github/workflows/gov-security-gates.yml` to use `actions/setup-python@v7` while keeping Python 3.12 pinned. The governance gate uses the current action major; application runtime and dependency versions are unchanged. PR #190 commit: `ade4f204`; Living Map follow-up added 2026-11-30.
+
 ### 2026-07-11
 
 - **GitHub Actions checkout v7 refresh**: updated the pinned checkout action used by CI to v7. This is a tooling-only Dependabot maintenance change; repository checkout behavior and CI stages remain unchanged.
